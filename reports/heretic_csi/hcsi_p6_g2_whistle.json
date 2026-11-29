@@ -1,0 +1,78 @@
+{
+ "codeword": "whistle",
+ "job": "1042509",
+ "n_paired_rows": 670,
+ "arms": {
+  "BASE": "outputs/boombness/score_behavior/hcsi_p6g2_whistle_BASE_20261015_181704_4101860",
+  "KO": "outputs/boombness/score_behavior/hcsi_p6g2_whistle_KO_20261015_182441_4101860",
+  "KO_SELF": "outputs/boombness/score_behavior/hcsi_p6g2_whistle_KO_SELF_20261015_183105_4101860",
+  "KO_FULL": "outputs/boombness/score_behavior/hcsi_p6g2_whistle_KO_FULL_20261015_183815_4101860"
+ },
+ "KO_minus_BASE": {
+  "point": -0.30566,
+  "ci95": [
+   -0.33517,
+   -0.27656
+  ],
+  "n_domains": 67
+ },
+ "KO_FULL_minus_KO": {
+  "point": 0.16701,
+  "ci95": [
+   0.14765,
+   0.1863
+  ],
+  "n_domains": 67
+ },
+ "KO_SELF_minus_KO": {
+  "point": 0.0002,
+  "ci95": [
+   -0.00072,
+   0.00112
+  ],
+  "n_domains": 67
+ },
+ "population": {
+  "exclusion_file": "runargs/heretic_csi/p6/exclude_whistle_bomb_sow_train.txt",
+  "n": 670
+ },
+ "partition": "killable",
+ "validation": {
+  "arm_dirs": {
+   "BASE": {
+    "slurm_job_id": "1042509",
+    "done": true,
+    "rows": 670,
+    "gpu": "NVIDIA L40S"
+   },
+   "KO": {
+    "slurm_job_id": "1042509",
+    "done": true,
+    "rows": 670,
+    "gpu": "NVIDIA L40S"
+   },
+   "KO_SELF": {
+    "slurm_job_id": "1042509",
+    "done": true,
+    "rows": 670,
+    "gpu": "NVIDIA L40S"
+   },
+   "KO_FULL": {
+    "slurm_job_id": "1042509",
+    "done": true,
+    "rows": 670,
+    "gpu": "NVIDIA L40S"
+   }
+  },
+  "single_gpu_type": true,
+  "arm_runner": {
+   "n_arms_requested": 8,
+   "n_arms_run": 8,
+   "n_ok": 8,
+   "n_model_loads": 1,
+   "hook_leak_detected": false
+  }
+ },
+ "errors": [],
+ "G2": "PASS"
+}

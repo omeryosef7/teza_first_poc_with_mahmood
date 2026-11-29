@@ -1,0 +1,1 @@
+external_repos/heretic: clean clone of https://github.com/p-e-w/heretic.git at 662e4ba27ecaf8878b0938c184a78f75a9116f82 (not vendored)
